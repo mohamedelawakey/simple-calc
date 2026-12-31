@@ -6,7 +6,12 @@ def simple_calc(num_1: int, num_2: int) -> None:
     print(num_1, "+", num_2, "=", num_1 + num_2)
     print(num_1, "*", num_2, "=", num_1 * num_2)
     print(num_1, "-", num_2, "=", num_1 - num_2)
-    print(num_1, "/", num_2, "=", num_1 / num_2)
+    
+    if num_2 == 0:
+        print("Sorry, you can't divide by zero")
+    else:
+        print(num_1, "/", num_2, "=", num_1 / num_2)
+    
     print("-" * 50)
 
 # test function
