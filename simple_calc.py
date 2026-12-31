@@ -1,10 +1,14 @@
-num_1 = int(input("please enter number 1: "))
-num_2 = int(input("please enter number 2: "))
+def simple_calc(num_1: int, num_2: int) -> None:
+    num_1 = int(input("please enter number 1: "))
+    num_2 = int(input("please enter number 2: "))
 
-# operations
-print("-" * 50)
-print(num_1, "+", num_2, "=", num_1 + num_2)
-print(num_1, "*", num_2, "=", num_1 * num_2)
-print(num_1, "-", num_2, "=", num_1 - num_2)
-print(num_1, "/", num_2, "=", num_1 / num_2)
-print("-" * 50)
+    print("-" * 50)
+    print(num_1, "+", num_2, "=", num_1 + num_2)
+    print(num_1, "*", num_2, "=", num_1 * num_2)
+    print(num_1, "-", num_2, "=", num_1 - num_2)
+    print(num_1, "/", num_2, "=", num_1 / num_2)
+    print("-" * 50)
+
+# test function
+num1, num_2 = 0, 0
+simple_calc(num1, num_2)
